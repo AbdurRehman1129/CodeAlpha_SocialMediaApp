@@ -97,6 +97,7 @@ All routes except register, login and image viewing need `Authorization: Bearer 
 - Query values are type-checked and user input is escaped before use in searches
 - The frontend inserts user text as plain text only, so posts and comments cannot inject HTML
 
+
 ## Deploy (Render)
 
 1. Push this repo to GitHub.
