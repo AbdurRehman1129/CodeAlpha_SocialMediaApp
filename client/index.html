@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · SocialHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container wide">
+    <div class="layout">
+      <!-- Create post -->
+      <section class="card composer" aria-label="Create a post">
+        <div class="composer-row">
+          <div id="composerAvatar"></div>
+          <textarea id="postText" rows="2" maxlength="500" placeholder="What's on your mind?" aria-label="Post text"></textarea>
+        </div>
+        <div id="imagePreview" class="image-preview" hidden>
+          <img id="previewImg" alt="Selected image preview">
+          <button id="removeImage" class="icon-btn preview-remove" type="button" aria-label="Remove image"></button>
+        </div>
+        <div class="composer-actions">
+          <label class="btn btn-ghost btn-sm" for="imageInput" id="imageLabel">
+            <span id="imageIcon"></span> Photo
+          </label>
+          <input id="imageInput" type="file" accept="image/jpeg,image/png,image/gif,image/webp" hidden>
+          <span id="charCount" class="char-count">0 / 500</span>
+          <button id="postBtn" class="btn btn-primary" type="button" disabled>Post</button>
+        </div>
+      </section>
+
+      <!-- Suggested people -->
+      <aside class="card side" aria-label="Who to follow">
+        <h2 class="side-title">Who to follow</h2>
+        <div id="suggestions"><p class="muted side-empty">Loading…</p></div>
+      </aside>
+
+      <!-- Feed -->
+      <div class="feed-col">
+        <section id="feed" aria-label="Feed"></section>
+        <p id="feedStatus" class="feed-status">Loading your feed…</p>
+        <div class="load-more-wrap"><button id="loadMore" class="btn btn-ghost" type="button" hidden>Load more</button></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/feed.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

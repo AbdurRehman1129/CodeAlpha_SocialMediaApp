@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · SocialHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="auth-page">
+  <section class="auth-hero" aria-hidden="false">
+    <div class="auth-brand"><span class="brand-dot"></span>SocialHub</div>
+    <div class="auth-hero-copy">
+      <h1>Share a moment. See what your people are up to.</h1>
+      <p>Post photos and thoughts, follow friends, and join the conversation.</p>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <div class="mock mock-a">
+        <div class="mock-head"><span class="mock-av" style="--h:262">S</span><b>Sana</b><i>2m</i></div>
+        <p>Sunrise from the rooftop today.</p>
+        <div class="mock-foot">♥ 48 &nbsp; 12 comments</div>
+      </div>
+      <div class="mock mock-b">
+        <div class="mock-head"><span class="mock-av" style="--h:340">B</span><b>Bilal</b><i>1h</i></div>
+        <p>Shipped my first app tonight!</p>
+        <div class="mock-foot">♥ 126 &nbsp; 31 comments</div>
+      </div>
+      <div class="mock mock-c">
+        <div class="mock-head"><span class="mock-av" style="--h:28">H</span><b>Hira</b><i>3h</i></div>
+        <p>Rain, chai and a good book.</p>
+        <div class="mock-foot">♥ 87 &nbsp; 9 comments</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="auth-main">
+    <div class="auth-card card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" id="tabLogin" role="tab" type="button" aria-selected="true">Log in</button>
+        <button class="tab" id="tabRegister" role="tab" type="button" aria-selected="false">Create account</button>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <h2 class="auth-title">Welcome back</h2>
+        <p class="auth-sub">Log in to see what your people posted.</p>
+        <label class="field">Email
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="field">Password
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <p class="form-error" id="loginError" role="alert"></p>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Log in</button>
+      </form>
+
+      <form id="registerForm" novalidate hidden>
+        <h2 class="auth-title">Join SocialHub</h2>
+        <p class="auth-sub">It takes less than a minute.</p>
+        <label class="field">Full name
+          <input type="text" name="name" autocomplete="name" maxlength="50" required>
+        </label>
+        <label class="field">Username
+          <input type="text" name="username" autocomplete="username" maxlength="20" placeholder="letters, numbers, _" required>
+        </label>
+        <label class="field">Email
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="field">Password
+          <input type="password" name="password" autocomplete="new-password" minlength="6" maxlength="72" placeholder="at least 6 characters" required>
+        </label>
+        <p class="form-error" id="registerError" role="alert"></p>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Create account</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
